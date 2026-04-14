@@ -1,0 +1,82 @@
+[
+  {
+    "item_id": "bf-001",
+    "domain": "machine_learning",
+    "question": "Which of the following best describes the vanishing gradient problem in deep neural networks?",
+    "answer": "Gradients become exponentially small as they are backpropagated through many layers, slowing or halting learning in early layers.",
+    "distractors": [
+      "Gradients become too large and cause numerical overflow during training.",
+      "The model converges too quickly and stops updating weights after a few epochs.",
+      "Dropout randomly removes gradients during backpropagation."
+    ],
+    "difficulty_estimate": 0.55,
+    "item_type": "mcq",
+    "review_status": "approved",
+    "reviewer_labels": ["correct", "correct", "correct"],
+    "metadata": {"category": "deep_learning", "explanation": "Vanishing gradients occur due to repeated multiplication of small values in sigmoid/tanh activations."}
+  },
+  {
+    "item_id": "bf-002",
+    "domain": "machine_learning",
+    "question": "What is the primary advantage of using mini-batch gradient descent over stochastic gradient descent (SGD)?",
+    "answer": "Mini-batch gradient descent reduces variance of gradient estimates compared to SGD while remaining more computationally efficient than full-batch gradient descent.",
+    "distractors": [
+      "Mini-batch gradient descent always converges to the global minimum while SGD does not.",
+      "Mini-batch gradient descent requires no learning rate tuning unlike SGD.",
+      "Mini-batch gradient descent uses second-order gradient information to improve convergence."
+    ],
+    "difficulty_estimate": 0.60,
+    "item_type": "mcq",
+    "review_status": "approved",
+    "reviewer_labels": ["correct", "correct", "correct"],
+    "metadata": {"category": "optimization"}
+  },
+  {
+    "item_id": "bf-003",
+    "domain": "machine_learning",
+    "question": "In the context of the attention mechanism in Transformers, what is the purpose of scaling the dot product by 1/sqrt(d_k)?",
+    "answer": "To prevent the dot products from growing large in magnitude, which would push the softmax function into regions with extremely small gradients.",
+    "distractors": [
+      "To normalize the attention weights so they sum to exactly 1.0 before the softmax.",
+      "To ensure the query and key matrices have the same dimensionality.",
+      "To reduce the computational complexity of the attention operation from O(n^2) to O(n log n)."
+    ],
+    "difficulty_estimate": 0.72,
+    "item_type": "mcq",
+    "review_status": "approved",
+    "reviewer_labels": ["correct", "correct", "correct"],
+    "metadata": {"category": "transformers"}
+  },
+  {
+    "item_id": "bf-004",
+    "domain": "machine_learning",
+    "question": "Which regularization technique is equivalent to placing a Laplace prior on the model weights?",
+    "answer": "L1 regularization (Lasso)",
+    "distractors": [
+      "L2 regularization (Ridge)",
+      "Dropout",
+      "Batch normalization"
+    ],
+    "difficulty_estimate": 0.65,
+    "item_type": "mcq",
+    "review_status": "approved",
+    "reviewer_labels": ["correct", "correct", "correct"],
+    "metadata": {"category": "regularization"}
+  },
+  {
+    "item_id": "bf-005",
+    "domain": "machine_learning",
+    "question": "What does the KL divergence D_KL(P || Q) measure?",
+    "answer": "The expected log difference between probability distributions P and Q, measuring how much information is lost when Q is used to approximate P.",
+    "distractors": [
+      "The symmetric distance between two probability distributions.",
+      "The maximum likelihood estimate of parameters given observations from distribution P.",
+      "The entropy of distribution P minus the entropy of distribution Q."
+    ],
+    "difficulty_estimate": 0.70,
+    "item_type": "mcq",
+    "review_status": "approved",
+    "reviewer_labels": ["correct", "correct", "correct"],
+    "metadata": {"category": "information_theory"}
+  }
+]

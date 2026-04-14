@@ -1,0 +1,24 @@
+generation:
+  model: "gpt-4o"
+  domain: "machine_learning"
+  n_distractors: 3
+  batch_size: 5
+  default_difficulty_range: [0.2, 0.9]
+
+contamination:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  threshold: 0.85
+  batch_size: 256
+
+irt:
+  model: "2pl"
+  n_iter: 200
+  tol: 0.0001
+  n_quad: 21
+
+metrics:
+  confidence_threshold: 0.8
+
+export:
+  default_format: "jsonl"
+  hf_hub_private: true

@@ -1,0 +1,10 @@
+{"id": "corp-001", "text": "Gradient descent is an optimization algorithm used to minimize a function by iteratively moving in the direction of steepest descent as defined by the negative of the gradient."}
+{"id": "corp-002", "text": "The transformer architecture was introduced in the paper Attention Is All You Need. It relies entirely on self-attention mechanisms and dispenses with recurrence and convolutions."}
+{"id": "corp-003", "text": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and random fluctuations, resulting in poor generalization to new data."}
+{"id": "corp-004", "text": "Batch normalization is a technique to improve training of deep neural networks by normalizing the inputs of each layer to have zero mean and unit variance."}
+{"id": "corp-005", "text": "The bias-variance tradeoff describes the tension between a model's ability to minimize bias and variance. High bias leads to underfitting; high variance leads to overfitting."}
+{"id": "corp-006", "text": "Convolutional neural networks apply learnable filters across the spatial dimensions of an input, enabling them to capture local patterns like edges and textures in images."}
+{"id": "corp-007", "text": "Reinforcement learning involves an agent learning to make decisions by receiving rewards or penalties from an environment through trial-and-error interactions."}
+{"id": "corp-008", "text": "Support vector machines find the hyperplane that maximizes the margin between classes in a high-dimensional feature space, using kernel functions for non-linear separation."}
+{"id": "corp-009", "text": "The attention mechanism computes a weighted sum of value vectors, where weights are derived from the similarity between query and key vectors."}
+{"id": "corp-010", "text": "Cross-entropy loss measures the performance of a classification model whose output is a probability value between 0 and 1. It increases as the predicted probability diverges from the actual label."}
